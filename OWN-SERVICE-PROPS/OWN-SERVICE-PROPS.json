@@ -1,7 +1,7 @@
 {
   "id": "item",
-  "name": "Fractera Native Item",
-  "shortDescription": "",
+  "name": "Fractera Voice",
+  "shortDescription": "The voice of a node: says words aloud for every element of the project — an answer of an assistant, a reminder, a long text — with the caller's own ElevenLabs key.",
   "longDescription": "",
   "accepts": "",
   "returns": "",
@@ -26,8 +26,8 @@
     "a2a": false
   },
   "power": {
-    "default": "on",
+    "default": "off",
     "switch": "manual",
-    "wakeOnCall": false
+    "wakeOnCall": true
   }
 }
